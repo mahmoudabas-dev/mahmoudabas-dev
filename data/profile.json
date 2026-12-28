@@ -1,0 +1,161 @@
+{
+ "handle": "mahmoudabas-dev",
+ "name": "Mahmoud Ahmed Abas",
+ "bio": "Founder of TED WEB. Freelance full-stack web developer building websites and web apps.",
+ "location": "Egypt",
+ "followers": 1,
+ "following": 5,
+ "public_repos": 13,
+ "joined": "2024-12-25",
+ "langs": {
+  "HTML": 32941564,
+  "JavaScript": 493223,
+  "CSS": 149187,
+  "TypeScript": 634645,
+  "GDScript": 6690
+ },
+ "stats": {
+  "contributions": 59,
+  "commits": 25,
+  "prs": 0,
+  "issues": 0,
+  "stars": 0,
+  "repos": 13,
+  "active_days": 8
+ },
+ "commits": [
+  {
+   "sha": "e508291",
+   "repo": "nagdy-clinic",
+   "date": "2026-12-26",
+   "msg": "About subtitle: final text is now just the line about the doctor's scientific and professional record"
+  },
+  {
+   "sha": "5392e4a",
+   "repo": "althunian-store",
+   "date": "2026-12-25",
+   "msg": "remove the top announcement strip and its CSS site-wide; drop the ISO claim from the product trust row"
+  },
+  {
+   "sha": "1731fc7",
+   "repo": "althunian-store",
+   "date": "2026-12-25",
+   "msg": "cart: fill-then-confirm order (delivery fields before the order button, real button element); footer: TED WEB credit links to the portfolio in a new tab; schema: absolute product image URL"
+  },
+  {
+   "sha": "43825a7",
+   "repo": "althunian-store",
+   "date": "2026-12-25",
+   "msg": "footer: keep TED WEB credit clear of the floating WhatsApp button"
+  },
+  {
+   "sha": "05297b6",
+   "repo": "althunian-store",
+   "date": "2026-12-25",
+   "msg": "a11y: floating WhatsApp button to AA contrast"
+  },
+  {
+   "sha": "b47b93d",
+   "repo": "althunian-store",
+   "date": "2026-12-25",
+   "msg": "a11y: WhatsApp button, gold accents and footer sub-label to AA contrast"
+  },
+  {
+   "sha": "663af4a",
+   "repo": "mahmoudabas-dev",
+   "date": "2026-12-24",
+   "msg": "Point project links at the renamed account (mahmoudabas-dev)"
+  },
+  {
+   "sha": "29c3931",
+   "repo": "mahmoudabas-dev.github.io",
+   "date": "2026-12-24",
+   "msg": "Keep the portrait at full size on phones and take the height back from the type instead"
+  },
+  {
+   "sha": "be22cfc",
+   "repo": "mahmoudabas-dev.github.io",
+   "date": "2026-12-24",
+   "msg": "Smaller nav button on phones and a flexible portrait so his head clears the nav at every phone width"
+  },
+  {
+   "sha": "6342e98",
+   "repo": "mahmoudabas-dev.github.io",
+   "date": "2026-12-24",
+   "msg": "Trim the phone hero padding so the foot bar stays on screen, and bump the stylesheet version"
+  },
+  {
+   "sha": "b1a5fb8",
+   "repo": "mahmoudabas-dev.github.io",
+   "date": "2026-12-24",
+   "msg": "Version the stylesheet, font and script filenames so a stale cache cannot pair old CSS with new markup"
+  },
+  {
+   "sha": "8210d53",
+   "repo": "mahmoudabas-dev.github.io",
+   "date": "2026-12-24",
+   "msg": "We-voice copy, unified stack line, Arabic contact line, work email on the site"
+  },
+  {
+   "sha": "ff652d3",
+   "repo": "madinat-al-computer",
+   "date": "2026-12-24",
+   "msg": "Arabic README: use Western digits so they do not reorder"
+  },
+  {
+   "sha": "d90aa51",
+   "repo": "madinat-al-computer",
+   "date": "2026-12-24",
+   "msg": "Add a README: what the demo is, what is in it, and what is a placeholder"
+  },
+  {
+   "sha": "09ab83b",
+   "repo": "madinat-al-computer",
+   "date": "2026-12-24",
+   "msg": "Product cards: fence the price row and label the old price so two cards' prices cannot be confused"
+  },
+  {
+   "sha": "e8e744a",
+   "repo": "madinat-al-computer",
+   "date": "2026-12-24",
+   "msg": "Version the hero asset URLs so a cached stylesheet cannot mask a change"
+  },
+  {
+   "sha": "9cff5f2",
+   "repo": "madinat-al-computer",
+   "date": "2026-12-24",
+   "msg": "Hide the two-question chooser under the hero (it asks the same question the hero asks)"
+  },
+  {
+   "sha": "a29ac08",
+   "repo": "mahmoudabas-dev",
+   "date": "2026-12-22",
+   "msg": "Link Cook With Me now that it is public"
+  },
+  {
+   "sha": "483eba6",
+   "repo": "mahmoudabas-dev",
+   "date": "2026-12-22",
+   "msg": "Add profile README"
+  },
+  {
+   "sha": "cdc31f9",
+   "repo": "mostasharak-albeei-v10",
+   "date": "2026-12-22",
+   "msg": "Mostasharak Albeii v10: bilingual Arabic and English site"
+  },
+  {
+   "sha": "c7e0871",
+   "repo": "cook-with-me",
+   "date": "2026-12-22",
+   "msg": "Add README"
+  },
+  {
+   "sha": "9bcc86f",
+   "repo": "cook-with-me",
+   "date": "2026-12-15",
+   "msg": "Initial Hostinger project backup"
+  }
+ ],
+ "fetched_at": "2026-12-24T08:08:55Z"
+}
