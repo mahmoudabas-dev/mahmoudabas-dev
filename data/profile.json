@@ -8,6 +8,7 @@
  "public_repos": 13,
  "joined": "2024-12-25",
  "langs": {
+  "Python": 19182,
   "HTML": 32941564,
   "JavaScript": 493223,
   "CSS": 149187,
@@ -15,15 +16,21 @@
   "GDScript": 6690
  },
  "stats": {
-  "contributions": 59,
-  "commits": 25,
+  "contributions": 60,
+  "commits": 26,
   "prs": 0,
   "issues": 0,
-  "stars": 0,
+  "stars": 1,
   "repos": 13,
-  "active_days": 8
+  "active_days": 9
  },
  "commits": [
+  {
+   "sha": "a05a36d",
+   "repo": "mahmoudabas-dev",
+   "date": "2026-12-28",
+   "msg": "Redesign profile README with dark blue terminal-style hero and generated cards"
+  },
   {
    "sha": "e508291",
    "repo": "nagdy-clinic",
