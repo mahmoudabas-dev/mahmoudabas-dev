@@ -26,6 +26,12 @@
  },
  "commits": [
   {
+   "sha": "8d3f9a6",
+   "repo": "mahmoudabas-dev",
+   "date": "2026-12-29",
+   "msg": "Refresh profile cards"
+  },
+  {
    "sha": "a05a36d",
    "repo": "mahmoudabas-dev",
    "date": "2026-12-28",
