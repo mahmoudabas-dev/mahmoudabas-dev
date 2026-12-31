@@ -26,6 +26,12 @@
  },
  "commits": [
   {
+   "sha": "4c67412",
+   "repo": "mahmoudabas-dev",
+   "date": "2026-12-30",
+   "msg": "Refresh profile cards"
+  },
+  {
    "sha": "8d3f9a6",
    "repo": "mahmoudabas-dev",
    "date": "2026-12-29",
@@ -144,12 +150,6 @@
    "repo": "mahmoudabas-dev",
    "date": "2026-12-22",
    "msg": "Link Cook With Me now that it is public"
-  },
-  {
-   "sha": "483eba6",
-   "repo": "mahmoudabas-dev",
-   "date": "2026-12-22",
-   "msg": "Add profile README"
   },
   {
    "sha": "cdc31f9",
