@@ -26,6 +26,12 @@
  },
  "commits": [
   {
+   "sha": "2e208f0",
+   "repo": "mahmoudabas-dev",
+   "date": "2026-12-31",
+   "msg": "Refresh profile cards"
+  },
+  {
    "sha": "4c67412",
    "repo": "mahmoudabas-dev",
    "date": "2026-12-30",
@@ -144,12 +150,6 @@
    "repo": "madinat-al-computer",
    "date": "2026-12-24",
    "msg": "Hide the two-question chooser under the hero (it asks the same question the hero asks)"
-  },
-  {
-   "sha": "a29ac08",
-   "repo": "mahmoudabas-dev",
-   "date": "2026-12-22",
-   "msg": "Link Cook With Me now that it is public"
   },
   {
    "sha": "cdc31f9",
