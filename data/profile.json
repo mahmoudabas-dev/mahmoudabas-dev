@@ -9,7 +9,7 @@
  "joined": "2024-12-25",
  "langs": {
   "Python": 19182,
-  "HTML": 32941564,
+  "HTML": 32955020,
   "JavaScript": 493223,
   "CSS": 149187,
   "TypeScript": 634645,
@@ -25,6 +25,18 @@
   "active_days": 9
  },
  "commits": [
+  {
+   "sha": "d5e3866",
+   "repo": "mahmoudabas-dev",
+   "date": "2027-01-01",
+   "msg": "Refresh profile cards"
+  },
+  {
+   "sha": "328f78c",
+   "repo": "mahmoudabas-dev.github.io",
+   "date": "2027-01-01",
+   "msg": "Add a Projects section with the six new builds, each with its own card and screenshot"
+  },
   {
    "sha": "2e208f0",
    "repo": "mahmoudabas-dev",
@@ -86,12 +98,6 @@
    "msg": "a11y: WhatsApp button, gold accents and footer sub-label to AA contrast"
   },
   {
-   "sha": "663af4a",
-   "repo": "mahmoudabas-dev",
-   "date": "2026-12-24",
-   "msg": "Point project links at the renamed account (mahmoudabas-dev)"
-  },
-  {
    "sha": "29c3931",
    "repo": "mahmoudabas-dev.github.io",
    "date": "2026-12-24",
@@ -114,12 +120,6 @@
    "repo": "mahmoudabas-dev.github.io",
    "date": "2026-12-24",
    "msg": "Version the stylesheet, font and script filenames so a stale cache cannot pair old CSS with new markup"
-  },
-  {
-   "sha": "8210d53",
-   "repo": "mahmoudabas-dev.github.io",
-   "date": "2026-12-24",
-   "msg": "We-voice copy, unified stack line, Arabic contact line, work email on the site"
   },
   {
    "sha": "ff652d3",
